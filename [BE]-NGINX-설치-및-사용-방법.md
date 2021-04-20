@@ -161,4 +161,5 @@
    sudo firewall-cmd --list-all
    ```
 
-   
+---
+> [https 설정법](https://gdtbgl93.tistory.com/97?category=795591)
