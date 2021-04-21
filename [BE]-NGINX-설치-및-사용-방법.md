@@ -163,3 +163,4 @@
 
 ---
 > [https 설정법](https://gdtbgl93.tistory.com/97?category=795591)
+> [프록시 캐싱](https://www.joinc.co.kr/w/man/12/nginx/static)
